@@ -43,6 +43,6 @@ For POST, DELETE, and PUT requests, an API key must be provided in the Authoriza
 
 Please beware that the PUT and PATCH methods are not implemented yet. If required, you can add them following the same structure.
 
-Remember to replace <API_KEY>, <FILE>, and <FILENAME> with your actual API key, file data, and filename, respectively. Also, the server responses are JSON objects, so you might want to handle them accordingly in your client-side code.
+Remember to replace variables in **".env"** with your actual API key, file data, filename, etc. Also, the server responses are JSON objects, so you might want to handle them accordingly in your client-side code.
 
 This is a basic documentation. Depending on your needs, you might want to add more details like error codes, rate limits, etc. Also, consider using a tool like Swagger or Postman to create a more interactive and user-friendly API documentation.
