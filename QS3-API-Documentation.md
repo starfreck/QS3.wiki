@@ -1,4 +1,3 @@
-# QS3 API Documentation
 ## Base URL
 
 The base URL for all endpoints is the value of $_ENV['BASE_URL'].
